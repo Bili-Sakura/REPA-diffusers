@@ -1,2 +1,32 @@
-*.DS_Store
-.vscode/
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Environments
+.env
+.venv
+env/
+venv/
+
+# Test / tooling
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Project artifacts
+/checkpoints
+/pretrained_models
+/ckpts
+/exps
+/samples
+/wandb
+*.pt
+*.npz

@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "diffusers-repa"
+version = "0.1.0"
+description = "Diffusers-style REPA / SiT components for representation-aligned diffusion transformers."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "diffusers>=0.30.1",
+    "torch",
+    "torchvision",
+    "timm",
+    "safetensors",
+    "transformers",
+    "accelerate",
+    "numpy",
+]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
